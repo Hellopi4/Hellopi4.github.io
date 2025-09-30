@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров - GadgetHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="company-name">GadgetHub</div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О Компании</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="price.html">Прайс-лист</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="header-decoration top-left">📱</div>
+            <div class="header-decoration top-right">🎧</div>
+            <div class="header-decoration bottom-left">⌚</div>
+            <div class="header-decoration bottom-right">🔋</div>
+            
+            <div class="page-badge">Более 500 товаров в наличии</div>
+            <h1 class="page-title">Каталог Товаров</h1>
+            <p class="page-subtitle">Широкий выбор смартфонов, наушников и аксессуаров от ведущих мировых брендов. Гарантия качества и лучшие цены в Брянске.</p>
+        </section>
+
+        <section class="category" id="smartphones">
+            <h3>Смартфоны</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge new">Новинка</div>
+                    <img src="images/iphone15.jpg" alt="Apple iPhone 15" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMWUxZTFmIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTBhMGEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjAiPua1i+ivleWbvuWDjzwvdGV4dD4KPC9zdmc+'">
+                    <h4>Apple iPhone 15</h4>
+                    <p class="product-description">Новый дизайн, чип A16 Bionic, камера 48 МП</p>
+                    <ul class="product-specs">
+                        <li>Экран: 6.1" Super Retina XDR</li>
+                        <li>Память: 128 ГБ</li>
+                        <li>Камера: 48 МП + 12 МП</li>
+                        <li>Процессор: A16 Bionic</li>
+                    </ul>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/samsung-s23.jpg" alt="Samsung Galaxy S23" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMWUxZTFmIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTBhMGEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiPlNhbXN1bmcgUzIzPC90ZXh0Pgo8L3N2Zz4='">
+                    <h4>Samsung Galaxy S23</h4>
+                    <p class="product-description">Мощный Android-смартфон с лучшей камерой</p>
+                    <ul class="product-specs">
+                        <li>Экран: 6.1" Dynamic AMOLED</li>
+                        <li>Память: 256 ГБ</li>
+                        <li>Камера: 50 МП + 10 МП + 12 МП</li>
+                        <li>Процессор: Snapdragon 8 Gen 2</li>
+                    </ul>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-badge sale">Акция</div>
+                    <img src="images/xiaomi-13.jpg" alt="Xiaomi 13" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMWUxZTFmIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTBhMGEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiPlhpYW9taSAxMzwvdGV4dD4KPC9zdmc+'">
+                    <h4>Xiaomi 13</h4>
+                    <p class="product-description">Флагман с Leica-камерой по доступной цене</p>
+                    <ul class="product-specs">
+                        <li>Экран: 6.36" AMOLED</li>
+                        <li>Память: 256 ГБ</li>
+                        <li>Камера: 50 МП Leica</li>
+                        <li>Процессор: Snapdragon 8 Gen 2</li>
+                    </ul>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="category" id="headphones">
+            <h3>Наушники</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge new">Новинка</div>
+                    <img src="images/airpods-pro.jpg" alt="Apple AirPods Pro" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMWUxZTFmIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTBhMGEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiPkFpclBvZHMgUHJvPC90ZXh0Pgo8L3N2Zz4='">
+                    <h4>Apple AirPods Pro (2gen)</h4>
+                    <p class="product-description">Беспроводные наушники с шумоподавлением</p>
+                    <ul class="product-specs">
+                        <li>Тип: True Wireless</li>
+                        <li>Шумоподавление: Active Noise Cancellation</li>
+                        <li>Время работы: 6 часов</li>
+                        <li>Влагозащита: IPX4</li>
+                    </ul>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/sony-wh1000xm5.jpg" alt="Sony WH-1000XM5" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMWUxZTFmIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTBhMGEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTYiPlNvbnkgV0gtMTAwMFhNNTwvdGV4dD4KPC9zdmc+'">
+                    <h4>Sony WH-1000XM5</h4>
+                    <p class="product-description">Превосходное шумоподавление и качество звука</p>
+                    <ul class="product-specs">
+                        <li>Тип: Накладные</li>
+                        <li>Шумоподавление: Adaptive Sound Control</li>
+                        <li>Время работы: 30 часов</li>
+                        <li>Блютуз: 5.2</li>
+                    </ul>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="category" id="accessories">
+            <h3>Аксессуары</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/phone-case.jpg" alt="Чехол для iPhone" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMWUxZTFmIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTBhMGEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiPuC0u9C00YfQuNC8PC90ZXh0Pgo8L3N2Zz4='">
+                    <h4>Чехол для iPhone 15 Pro</h4>
+                    <p class="product-description">Силиконовый чехол оригинальный Apple</p>
+                    <ul class="product-specs">
+                        <li>Материал: силикон</li>
+                        <li>Цвет: 5 вариантов</li>
+                        <li>Совместимость: iPhone 15 Pro</li>
+                    </ul>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/powerbank.jpg" alt="Power Bank" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMWUxZTFmIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTBhMGEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiPlBvd2VyIEJhbms8L3RleHQ+Cjwvc3ZnPg=='>
+                    <h4>Power Bank Xiaomi 20000 mAh</h4>
+                    <p class="product-description">Мощный power bank с быстрой зарядкой</p>
+                    <ul class="product-specs">
+                        <li>Емкость: 20000 mAh</li>
+                        <li>Выходы: 2x USB, Type-C</li>
+                        <li>Быстрая зарядка: 18W</li>
+                    </ul>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 GadgetHub. Все права защищены.</p>
+        <p>Последнее обновление: 30.09.2024</p>
+        <p>Телефон: +7 (4832) 12-34-56 | Email: info@gadgethub.ru</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - GadgetHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="company-name">GadgetHub</div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О Компании</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="price.html">Прайс-лист</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="header-decoration top-left">📍</div>
+            <div class="header-decoration top-right">📞</div>
+            <div class="header-decoration bottom-left">✉️</div>
+            <div class="header-decoration bottom-right">🕒</div>
+            
+            <div class="page-badge">Мы всегда на связи</div>
+            <h1 class="page-title">Контакты</h1>
+            <p class="page-subtitle">Свяжитесь с нами любым удобным способом. Наши специалисты готовы ответить на все ваши вопросы и помочь с выбором техники.</p>
+        </section>
+
+        <section class="contact-details">
+            <div class="contact-info">
+                <h3>Контактная информация</h3>
+                <div class="contact-item">
+                    <strong>📞 Телефон:</strong>
+                    <p>+7 (4832) 12-34-56</p>
+                </div>
+                <div class="contact-item">
+                    <strong>📧 Email:</strong>
+                    <p>info@gadgethub.ru</p>
+                </div>
+                <div class="contact-item">
+                    <strong>📍 Адрес:</strong>
+                    <p>г. Брянск, Брянский государственный технический университет, корпус № 2</p>
+                </div>
+                <div class="contact-item">
+                    <strong>🕒 Режим работы:</strong>
+                    <p>Пн-Пт: 9:00-21:00<br>Сб-Вс: 10:00-20:00</p>
+                </div>
+                <div class="contact-item">
+                    <strong>🚗 Парковка:</strong>
+                    <p>Бесплатная парковка на территории университета</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Форма обратной связи</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Ваше имя:</label>
+                        <input type="text" id="name" name="name" required placeholder="Иван Иванов">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (4832) 12-34-56">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение:</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Опишите ваш вопрос или пожелание..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить сообщение</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <h3>Как нас найти</h3>
+            <div class="map-container">
+                <div style="position:relative;overflow:hidden; border-radius: 15px;">
+                    <iframe 
+                        src="https://yandex.ru/map-widget/v1/?indoorLevel=1&ll=34.303867%2C53.304437&mode=poi&poi%5Bpoint%5D=34.303756%2C53.304361&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D193969234614&z=16.61" 
+                        width="100%" 
+                        height="400" 
+                        frameborder="0" 
+                        allowfullscreen="true" 
+                        style="border: none; border-radius: 15px;">
+                    </iframe>
+                </div>
+            </div>
+            <div class="map-instructions">
+                <p><strong>📍 Адрес:</strong> Брянск, Брянский государственный технический университет, корпус № 2</p>
+                <p><strong>🚗 Парковка:</strong> Бесплатная парковка на территории университета</p>
+                <p><strong>🚌 Общественный транспорт:</strong> Остановка "Технический университет"</p>
+                <p><strong>🚶 Пешком:</strong> 5 минут от остановки общественного транспорта</p>
+            </div>
+        </section>
+
+        <section class="additional-contacts">
+            <h3>Дополнительные контакты</h3>
+            <div class="additional-grid">
+                <div class="additional-item">
+                    <h4>📱 Отдел продаж</h4>
+                    <p>sales@gadgethub.ru<br>+7 (4832) 12-34-57</p>
+                    <p class="contact-hours">Пн-Пт: 9:00-21:00</p>
+                </div>
+                <div class="additional-item">
+                    <h4>🔧 Техническая поддержка</h4>
+                    <p>support@gadgethub.ru<br>+7 (4832) 12-34-58</p>
+                    <p class="contact-hours">Пн-Вс: 10:00-20:00</p>
+                </div>
+                <div class="additional-item">
+                    <h4>💼 Оптовые закупки</h4>
+                    <p>wholesale@gadgethub.ru<br>+7 (4832) 12-34-59</p>
+                    <p class="contact-hours">Пн-Пт: 10:00-18:00</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="social-links">
+            <h3>Мы в социальных сетях</h3>
+            <div class="social-grid">
+                <div class="social-item">
+                    <h4>📘 ВКонтакте</h4>
+                    <p>vk.com/gadgethub_bryansk</p>
+                </div>
+                <div class="social-item">
+                    <h4>📷 Instagram</h4>
+                    <p>@gadgethub_bryansk</p>
+                </div>
+                <div class="social-item">
+                    <h4>📱 Telegram</h4>
+                    <p>@gadgethub_bryansk</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 GadgetHub. Все права защищены.</p>
+        <p>Последнее обновление: 30.09.2025</p>
+        <p>Телефон: +7 (4832) 12-34-56 | Email: info@gadgethub.ru</p>
+        <p>Адрес: г. Брянск, БГТУ, корпус № 2</p>
+    </footer>
+</body>
+</html>
